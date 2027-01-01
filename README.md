@@ -2,7 +2,7 @@
 
 # Greenville Digital Cluster
 
-**BeamNG.drive · UI App · v4.5.2**
+**BeamNG.drive · UI App · v1.0**
 
 [**Download the mod ZIP**](https://github.com/wibless/Greenville-Digital-Cluster/releases/latest/download/greenville_digital_cluster.zip) &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [Установка](#установка)
 
