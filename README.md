@@ -8,17 +8,27 @@
 
 </div>
 
-![Full cluster with the street map on West Coast, USA](images/full.png)
+![Cruising through Greenville at 25 mph in S2 with the live map visible](images/cruise.png)
 
-## Your gauges and the road ahead
+*Greenville · 25 mph · S2 · Cruise control active*
 
-Read your speed, gear and warning lights alongside a live map of nearby roads. Switch to the compact layout to give the map more room. The dashboard uses vehicle telemetry and road data from BeamNG.drive, so available readings vary by vehicle and map.
+## Dashboard controls
 
-| Primary layout | Compact layout |
+- **Gears** — The cluster shows **P, R, N, D, S, M** and numbered gears such as **1, 2, 3, S2, M3**, depending on the transmission and the data the vehicle sends.
+- **Cruise control** — Click the speedometer icon to toggle cruise on supported vehicles. Use the arrows beside the green target speed to adjust it.
+- **Settings** — Use the left and right arrows to find the compass screen. **Click the compass** to open settings for speed units, speed limit units and extra warnings.
+
+| 1 · Click the compass | 2 · Choose your settings |
 |:---:|:---:|
-| ![Primary map layout](images/primary.png) | ![Compact map layout](images/compact.png) |
+| [![Compass and trip distance](images/compass.png)](images/compass.png) | [![Speed units, limits and warnings](images/settings.png)](images/settings.png) |
 
-*Captured in BeamNG.drive on West Coast, USA. The map and vehicle shown are part of the game.*
+*Screenshots taken in BeamNG.drive on Greenville. The map is a separate mod.*
+
+## Управление приборкой
+
+- **Передачи** — приборка показывает **P, R, N, D, S, M** и номера передач, например **1, 2, 3, S2, M3**. Обозначения зависят от коробки и данных автомобиля.
+- **Круиз-контроль** — нажми на значок спидометра, чтобы включить или выключить круиз, если автомобиль его поддерживает. Стрелки рядом с зелёным числом меняют заданную скорость.
+- **Настройки** — стрелками влево и вправо перейди на экран компаса. **Нажми на компас**, чтобы выбрать единицы скорости и дорожных ограничений, а также включить дополнительные предупреждения.
 
 ## Installation
 
