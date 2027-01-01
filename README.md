@@ -49,3 +49,7 @@
 ---
 
 Independent community mod. Montserrat is included under the SIL Open Font License.
+
+**0 original assets from Greenville on Roblox were used in this mod.**
+
+**В моде использовано 0 оригинальных ассетов из Greenville в Roblox.**
