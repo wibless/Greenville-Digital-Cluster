@@ -14,6 +14,7 @@
 
 ## Dashboard controls
 
+- **Warning lights** — ABS, AEB, ESC and TCS light up when the vehicle reports the corresponding warning.
 - **Gears** — The cluster shows **P, R, N, D, S, M** and numbered gears such as **1, 2, 3, S2, M3**, depending on the transmission and the data the vehicle sends.
 - **Cruise control** — Click the speedometer icon to toggle cruise on supported vehicles. Use the arrows beside the green target speed to adjust it.
 - **Settings** — Use the left and right arrows to find the compass screen. **Click the compass** to open settings for speed units, speed limit units and extra warnings.
@@ -26,6 +27,7 @@
 
 ## Управление приборкой
 
+- **Индикаторы ABS, AEB, ESC и TCS** загораются, когда автомобиль передаёт соответствующее предупреждение.
 - **Передачи** — приборка показывает **P, R, N, D, S, M** и номера передач, например **1, 2, 3, S2, M3**. Обозначения зависят от коробки и данных автомобиля.
 - **Круиз-контроль** — нажми на значок спидометра, чтобы включить или выключить круиз, если автомобиль его поддерживает. Стрелки рядом с зелёным числом меняют заданную скорость.
 - **Настройки** — стрелками влево и вправо перейди на экран компаса. **Нажми на компас**, чтобы выбрать единицы скорости и дорожных ограничений, а также включить дополнительные предупреждения.
